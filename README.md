@@ -8,6 +8,11 @@
 
 A window manager plugin for Vue 3
 
+> [!IMPORTANT]
+> Vue LWM is no longer maintained.  
+> Today, AI can create similar stuff, and maybe even better,  
+> and I don't have the energy to maintain it anymore either.
+
 ## Documentation
 To view docs, visit [https://latedreamxd.github.io/vue-late-window-manager/](https://latedreamxd.github.io/vue-late-window-manager/)
 
